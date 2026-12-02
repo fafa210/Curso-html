@@ -1,0 +1,243 @@
+
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #303746;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+/* Barra superior */
+header {
+    background-color: #713080;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    left:0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav h2 {
+    color: white;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f5d76e;
+}
+
+/* Imagem principal */
+.banner {
+    max-width: 1000px;
+    width: calc(100% - 40px);
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.imagem-principal {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+/* Capa da matéria */
+.capa {
+    background-color: #713080;
+    color: white;
+    padding: 35px 25px 0;
+    max-width: 1000px;
+    margin: 35px auto 0;
+}
+
+.categoria {
+    font-size: 13px;
+}
+
+.capa h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-top: 30px;
+}
+
+.subtitulo {
+    font-size: 19px;
+    max-width: 750px;
+}
+
+.informacoes {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+    padding-bottom: 20px;
+    font-size: 13px;
+}
+
+.legenda {
+    color: #dddddd;
+    font-size: 12px;
+    padding-bottom: 15px;
+}
+
+/* Conteúdo */
+.conteudo {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+/* Índice */
+.indice {
+    background-color: #f7f3f8;
+    border-left: 5px solid #713080;
+    padding: 20px 25px;
+    margin-bottom: 50px;
+    border-radius: 5px;
+}
+
+.indice h2 {
+    color: #713080;
+}
+
+.indice ul {
+    padding-left: 20px;
+}
+
+.indice li {
+    margin-bottom: 10px;
+}
+
+.indice a {
+    color: #343044;
+}
+
+.indice a:hover {
+    color: #713080;
+}
+
+/* Títulos e parágrafos */
+section {
+    margin-bottom: 45px;
+    scroll-margin-top: 25px;
+}
+
+section h1,
+section h2 {
+    color: #713080;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 17px;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
+/* Mensagem final */
+.mensagem {
+    background-color: #f7f3f8;
+    border-left: 5px solid #713080;
+    padding: 25px;
+    margin-top: 50px;
+    border-radius: 5px;
+}
+
+.mensagem h2 {
+    color: #713080;
+}
+
+/* Rodapé */
+footer {
+    background-color: #713080;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .banner {
+        width: calc(100% - 30px);
+        margin: 20px auto;
+        border-radius: 7px;
+    }
+
+    .imagem-principal {
+        aspect-ratio: 4 / 3;
+    }
+
+    .capa {
+        margin-top: 15px;
+        padding: 25px 15px 0;
+    }
+
+    .capa h1 {
+        font-size: 27px;
+    }
+
+    .subtitulo {
+        font-size: 16px;
+    }
+
+    .informacoes {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .conteudo {
+        padding: 0 15px;
+    }
+
+    section h1,
+    section h2 {
+        font-size: 22px;
+    }
+
+    section p {
+        font-size: 16px;
+    }
+
+}
